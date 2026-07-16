@@ -1,4 +1,4 @@
-# 👋 Hi there! I'm Xaad Ali
+# 👋 Hi there! I'm Saad Ali
 
 Welcome to my GitHub profile! I'm a passionate and results-driven **Full Stack Software Engineer** with a strong focus on building scalable, secure, and user-friendly web applications.
 
@@ -35,7 +35,7 @@ I also enjoy **mentoring junior developers** and continuously improving engineer
 ## 🌐 Connect With Me
 
 - 📧 Email: saaadali0087@gmail.com  
-- 💼 LinkedIn: *https://www.linkedin.com/in/xaad-ali-640555225/*  
+- 💼 LinkedIn: *https://www.linkedin.com/in/saad-ali-640555225/*  
 - 💻 Portfolio: *https://my-repositary-three.vercel.app/*  
 
 ---
