@@ -93,7 +93,7 @@ Building scalable, enterprise-grade systems for clients across **Pakistan, the U
 
 ## 🔨 Key Projects
 
-### 🐎 Stable Stakes — Real-Time Fantasy Gaming Platform
+### 🐎 [Stable Stakes](https://app.stablestakes.com/auth) — Real-Time Fantasy Gaming Platform
 `Stack: Next.js · NestJS · PostgreSQL · Redis · AWS · Socket.io`
 
 - Designed and built the full product from the ground up — SSR Next.js frontend, NestJS RESTful API, PostgreSQL schema, Redis caching — serving a high-traffic fantasy horse-racing audience
