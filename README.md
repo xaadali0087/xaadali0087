@@ -7,7 +7,7 @@ Building scalable, enterprise-grade systems for clients across **Pakistan, the U
 
 ## 🚀 What I Build
 
-- ⚙️ High-throughput backend APIs — Node.js, NestJS, Express, **Go (Gin)**, **Java (Spring Boot)**
+- ⚙️ High-throughput backend APIs — Node.js, NestJS, Express
 - 🎯 Modern frontends — React.js, Next.js, Angular, Redux Toolkit, Tailwind, MUI
 - 🧠 LLM integration & RAG pipelines — OpenAI, Claude (Anthropic), prompt engineering, agentic workflows
 - 🤖 MCP (Model Context Protocol) server tooling and AI-integrated platforms
